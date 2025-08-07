@@ -1,0 +1,64 @@
+<!DOCTYPE HTML>
+<!--
+	Eventually by HTML5 UP
+	html5up.net | @ajlkn
+	Free for personal and commercial use under the CCA 3.0 license (html5up.net/license)
+-->
+<html>
+	<head>
+		<title>Sự kiện ra mắt giày thể thao mới</title>
+		<meta charset="utf-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=no" />
+		<link rel="stylesheet" href="assets/css/main.css" />
+	</head>
+	<body class="is-preload">
+
+		<!-- Header -->
+		<header id="header">
+			<h1>Sự kiện ra mắt giày thể thao mới</h1>
+			<p>Tự tin thể hiện phong cách với dòng giày thể thao mới của chúng tôi! Sự kiện ra mắt sẽ mang đến cho bạn cái nhìn độc đáo về sự kết hợp hoàn hảo giữa thiết kế hiện đại, công nghệ tiên tiến và hiệu suất vượt trội.</p>
+		</header>
+
+		<!-- Signup Form -->
+		<form id="signup-form" method="post" action="#">
+			<input type="email" name="email" id="email" placeholder="Email Address" />
+			<input type="submit" value="Đăng kí ngay" />
+		</form>
+		<div id="countdown"></div>
+		<!-- Footer -->
+		<footer id="footer">
+			<ul class="icons">
+				<li><a href="#" class="icon brands fa-twitter"><span class="label">Twitter</span></a></li>
+				<li><a href="#" class="icon brands fa-instagram"><span class="label">Instagram</span></a></li>
+				<li><a href="#" class="icon brands fa-github"><span class="label">GitHub</span></a></li>
+				<li><a href="#" class="icon fa-envelope"><span class="label">Email</span></a></li>
+			</ul>
+			<ul class="copyright">
+				<li>&copy; Untitled.</li>
+				<li>Credits: <a href="http://html5up.net">HTML5 UP</a></li>
+			</ul>
+		</footer>
+
+		<!-- Scripts -->
+
+		<script src="assets/js/main.js"></script>
+		<div id="countdown"></div>
+
+		<script>
+			var countDownDate = new Date("Aug 30, 2025 00:00:00").getTime();
+			var x = setInterval(function () {
+				var now = new Date().getTime();
+				var distance = countDownDate - now;
+				var days = Math.floor(distance / (1000 * 60 * 60 * 24));
+				var hours = Math.floor((distance % (1000 * 60 * 60 * 24)) / (1000 * 60 * 60));
+				var minutes = Math.floor((distance % (1000 * 60 * 60)) / (1000 * 60));
+				var seconds = Math.floor((distance % (1000 * 60)) / 1000);
+				document.getElementById("countdown").innerHTML = days + " ngày " + hours + " giờ " + minutes + " phút " + seconds + " giây ";
+				if (distance < 0) {
+					clearInterval(x);
+					document.getElementById("countdown").innerHTML = "SỰ KIỆN ĐÃ BẮT ĐẦU!";
+				}
+			}, 1000);
+		</script>
+	</body>
+</html>
